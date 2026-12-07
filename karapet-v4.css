@@ -1,0 +1,21 @@
+/* KARAPET 4.0 — дополнительные стили */
+#kp4-tools {
+    font-family: inherit;
+}
+#kp4-tools h2 {
+    letter-spacing: .3px;
+}
+#kp4-tools input:focus,
+#kp4-tools select:focus,
+.kp4-dialog textarea:focus {
+    outline: 2px solid #c58a4b;
+    outline-offset: 2px;
+}
+.kp4-dialog a {
+    display: inline-block;
+    text-decoration: none;
+    margin: 5px 0;
+}
+.kp4-dialog textarea {
+    resize: vertical;
+}

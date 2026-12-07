@@ -1,0 +1,117 @@
+:root {
+  --home-bg: #b99a78;
+  --home-paper: #d7bb98;
+  --home-wood: #805638;
+  --home-wood-dark: #382419;
+  --home-copper: #a65332;
+  --home-text: #39271b;
+  --home-muted: #70543d;
+  --home-border: #a98460;
+  --home-shadow: 0 12px 30px rgba(49, 29, 17, .18);
+}
+
+/* Общий фон */
+html, body {
+  background: #b99a78 !important;
+  color: #39271b !important;
+}
+
+/* Основные поверхности */
+main, .section, .tab-panel {
+  background-color: #c9a984;
+  color: #39271b;
+}
+
+/* Заголовки */
+h1, h2, h3, h4 {
+  color: #49301f !important;
+}
+
+/* Карточки блюд */
+.product {
+  background: #d7bb98 !important;
+  border: 1px solid #a98460 !important;
+  border-radius: 16px !important;
+  box-shadow: 0 7px 18px rgba(49, 29, 17, .13);
+  color: #39271b !important;
+  overflow: hidden;
+  transition: transform .22s ease, box-shadow .22s ease;
+}
+
+.product:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 28px rgba(49, 29, 17, .22);
+}
+
+.product > span:first-of-type {
+  color: #39271b !important;
+}
+
+.product .price {
+  color: #8d452b !important;
+  font-weight: 800;
+}
+
+/* Фотографии */
+.home-food-photo {
+  width: 120px !important;
+  height: 100px !important;
+  object-fit: cover !important;
+  border-radius: 12px !important;
+  border: 2px solid #b18b65;
+  background: #ad8965;
+}
+
+/* Кнопки */
+button, .btn, a.button {
+  background-color: #805638;
+  color: #fff0d9;
+  border-color: #69452d;
+  border-radius: 10px;
+}
+
+button:hover, .btn:hover, a.button:hover {
+  background-color: #a65332;
+  color: #fff3df;
+}
+
+/* Поля */
+input, textarea, select {
+  background: #c9a984 !important;
+  color: #39271b !important;
+  border: 1px solid #96704d !important;
+}
+
+input::placeholder, textarea::placeholder {
+  color: #72563e !important;
+}
+
+/* Навигация */
+nav, .tabs, [role="tablist"] {
+  background: #805638;
+  border-color: #69452d;
+}
+
+nav a, [role="tab"] {
+  color: #f0d9b8;
+}
+
+/* Подвал */
+footer {
+  background: #382419 !important;
+  color: #e6c9a4 !important;
+}
+
+/* Убираем белые и молочные поверхности */
+.card, .modal, .panel, .kp4-modal-content {
+  background-color: #c9a984;
+  color: #39271b;
+  border-color: #a98460;
+}
+
+@media (max-width: 600px) {
+  .home-food-photo {
+    width: 88px !important;
+    height: 82px !important;
+  }
+}

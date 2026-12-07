@@ -1,0 +1,197 @@
+/* KARAPET UPGRADE 2.0 */
+
+.k2-progress {
+    position: fixed;
+    z-index: 9999;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 3px;
+    background: linear-gradient(90deg,#9b6039,#f0bd83);
+    box-shadow: 0 0 12px #bd8050;
+}
+
+.k2-search {
+    position: relative;
+    margin: 20px 0;
+    padding: 22px;
+    border: 1px solid #795238;
+    border-radius: 17px;
+    background: linear-gradient(145deg,#39271b,#211710);
+    box-shadow: 0 12px 30px rgba(0,0,0,.24);
+}
+
+.k2-search-title {
+    margin-bottom: 12px;
+    color: #e0ad76;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.k2-search input {
+    width: 100%;
+    min-height: 51px;
+    padding: 13px 17px;
+    border: 1px solid #805537;
+    border-radius: 11px;
+    outline: none;
+    background: #1d140f;
+    color: #f2e3ce;
+    font: inherit;
+    font-size: 15px;
+}
+
+.k2-search input:focus {
+    border-color: #e0ad76;
+    box-shadow: 0 0 0 3px rgba(224,173,118,.13);
+}
+
+.k2-search-status {
+    min-height: 23px;
+    margin-top: 9px;
+    color: #bda58c;
+    font-size: 13px;
+}
+
+#karapet-tabs button .k2-count {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 21px;
+    height: 21px;
+    margin-left: 5px;
+    padding: 0 5px;
+    border-radius: 20px;
+    background: rgba(0,0,0,.23);
+    color: #f0c18c;
+    font-size: 10px;
+}
+
+.product {
+    animation: k2CardIn .35s ease both;
+}
+
+@keyframes k2CardIn {
+    from { opacity: 0; transform: translateY(9px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.product.k2-hidden {
+    display: none !important;
+}
+
+.k2-empty {
+    display: none;
+    padding: 25px;
+    text-align: center;
+    color: #c4a488;
+    border: 1px dashed #795238;
+    border-radius: 12px;
+}
+
+.k2-empty.visible {
+    display: block;
+}
+
+.k2-top {
+    position: fixed;
+    right: 22px;
+    bottom: 25px;
+    z-index: 500;
+    width: 48px;
+    height: 48px;
+    border: 1px solid #d5a071;
+    border-radius: 50%;
+    background: linear-gradient(135deg,#bd8050,#80502f);
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+    box-shadow: 0 7px 22px rgba(0,0,0,.35);
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(12px);
+    transition: .25s ease;
+}
+
+.k2-top.visible {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0);
+}
+
+.k2-mobile-order {
+    display: none;
+}
+
+#karapet-contact-section,
+.kf-delivery-card,
+.karapet-intro {
+    transition: border-color .25s ease, transform .25s ease;
+}
+
+.kf-delivery-card:hover {
+    transform: translateY(-4px);
+    border-color: #d5a071;
+}
+
+.kf-contact-item a:focus-visible,
+.kf-button:focus-visible,
+#karapet-tabs button:focus-visible,
+.k2-top:focus-visible {
+    outline: 2px solid #f0bd83;
+    outline-offset: 4px;
+}
+
+@media(max-width:700px) {
+    .k2-search {
+        padding: 16px;
+        margin: 13px 0;
+    }
+
+    .k2-search-title {
+        font-size: 18px;
+    }
+
+    .k2-mobile-order {
+        position: fixed;
+        z-index: 450;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        display: block;
+        padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+        background: rgba(25,17,12,.96);
+        border-top: 1px solid #795238;
+        backdrop-filter: blur(12px);
+    }
+
+    .k2-mobile-order a {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 46px;
+        border-radius: 10px;
+        background: linear-gradient(135deg,#bd8050,#80502f);
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    .k2-top {
+        bottom: 83px;
+        right: 14px;
+    }
+
+    body {
+        padding-bottom: 72px;
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    .product,
+    .k2-top,
+    .kf-delivery-card {
+        animation: none !important;
+        transition: none !important;
+    }
+}
