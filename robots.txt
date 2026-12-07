@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vikamisustina76-star.github.io/shopShayrma/sitemap.xml
