@@ -1,4 +1,4 @@
-﻿(() => {
+(() => {
     "use strict";
 
     const params = new URLSearchParams(window.location.search);
@@ -11,10 +11,8 @@
 
         if (document.readyState === "loading") {
             document.addEventListener("DOMContentLoaded", () => {
-                setTimeout(openCart, 100);
-            });
+                // Корзина открывается только по нажатию пользователя.            });
         } else {
-            setTimeout(openCart, 100);
-        }
+            // Корзина открывается только по нажатию пользователя.        }
     }
 })();
